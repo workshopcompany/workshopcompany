@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#1a2332"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f2a541"/>
+      <stop offset="100%" stop-color="#e07856"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect x="0" y="300" width="1200" height="4" fill="url(#accent)"/>
+  <circle cx="90" cy="110" r="34" fill="none" stroke="#f2a541" stroke-width="3"/>
+  <circle cx="90" cy="110" r="14" fill="#f2a541"/>
+  <text x="150" y="126" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="bold" fill="#ffffff">workshopcompany</text>
+  <text x="150" y="176" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#b0b8c1">Songs, programs, and AI that touch people&#8217;s emotions.</text>
+  <text x="150" y="222" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#7d8590">Raccoon Story &#183; Vibe Coding &#183; AnimalFamily &#183; CAD &#183; AI agents</text>
+</svg>
