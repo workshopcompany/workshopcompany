@@ -2,7 +2,7 @@
 
 Songs, programs, and AI that touch people's emotions.
 
-🎵 Raccoon Story · 🤖 AI agents · 💻 Programs
+🎵 Raccoon Story · <img src="./assets/jarvis-icon.jpg" width="20" alt="Jarvis"/> AI agents · 💻 Programs
 
 ## 🎵 Music
 
@@ -34,7 +34,7 @@ Songs, programs, and AI that touch people's emotions.
 
 Streaming on [Spotify](https://distrokid.com/hyperfollow/raccoonstory/--) & Apple Music · Pre-save the next album: [DistroKid HyperFollow](https://distrokid.com/hyperfollow/raccoonstory/until-we-meet-again-merry-christmas)
 
-## 🤖 Projects
+## <img src="./assets/jarvis-icon.jpg" width="28" alt="Jarvis"/> Projects
 
 - [pc-control-agent](https://github.com/workshopcompany/pc-control-agent) — Control a Windows PC from anywhere with AI agents
 - [drawing-to-parametric-cad](https://github.com/workshopcompany/drawing-to-parametric-cad) — 2D drawing → parametric FreeCAD model
