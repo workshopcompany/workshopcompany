@@ -9,11 +9,18 @@ Songs, programs, and AI that touch people's emotions.
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://www.youtube.com/playlist?list=PLPF6CcSNSIJc">
-        <img src="./assets/seasons-album-card.svg" width="200" alt="Seasons Outside the Window"/>
+      <a href="https://distrokid.com/hyperfollow/raccoonstory/--">
+        <img src="./assets/dancing-raccoon-cover.jpg" width="200" alt="Dancing Raccoon"/>
       </a>
-      <br/><b>Seasons Outside the Window</b>
-      <br/>창밖의 계절 · 9 songs
+      <br/><b>Dancing Raccoon</b>
+      <br/>Raccoon Story
+    </td>
+    <td align="center" width="33%">
+      <a href="https://distrokid.com/hyperfollow/raccoonstory/--">
+        <img src="./assets/leave-me-alone-cover.jpg" width="200" alt="Leave Me Alone"/>
+      </a>
+      <br/><b>Leave Me Alone</b>
+      <br/>Single
     </td>
     <td align="center" width="33%">
       <a href="https://www.youtube.com/playlist?list=PLAZOEKLCzb0Y">
@@ -21,13 +28,6 @@ Songs, programs, and AI that touch people's emotions.
       </a>
       <br/><b>다시 피는 계절</b>
       <br/>The Season That Blooms Again · 8 songs
-    </td>
-    <td align="center" width="33%">
-      <a href="https://distrokid.com/hyperfollow/raccoonstory/--">
-        <img src="./assets/raccoon-music-cover.jpg" width="200" alt="Raccoon Music"/>
-      </a>
-      <br/><b>Raccoon Music</b>
-      <br/>First album · 10 songs
     </td>
   </tr>
 </table>
