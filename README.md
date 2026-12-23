@@ -23,11 +23,11 @@ Songs, programs, and AI that touch people's emotions.
       <br/>The Season That Blooms Again · 8 songs
     </td>
     <td align="center" width="33%">
-      <a href="https://www.youtube.com/playlist?list=PLLyUjStMlQm0">
-        <img src="./assets/carol-album-card.svg" width="200" alt="Until We Meet Again, Merry Christmas"/>
+      <a href="https://distrokid.com/hyperfollow/raccoonstory/--">
+        <img src="./assets/raccoon-music-cover.jpg" width="200" alt="Raccoon Music"/>
       </a>
-      <br/><b>Until We Meet Again, Merry Christmas</b>
-      <br/>Carol album · 7 songs
+      <br/><b>Raccoon Music</b>
+      <br/>First album · 10 songs
     </td>
   </tr>
 </table>
